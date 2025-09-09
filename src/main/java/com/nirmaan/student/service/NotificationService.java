@@ -42,7 +42,7 @@ public class NotificationService {
 
 	public void markAsRead(Long notificationId) {
 	    notificationRepository.findById(notificationId).ifPresent(notification -> {
-	        notification.setRead(true);  // Changed from setRead(true) to setIsRead(true)
+	    	notification.setIsRead(true); // Changed from setRead(true) to setIsRead(true)
 	        notificationRepository.save(notification);
 	    });
 	}

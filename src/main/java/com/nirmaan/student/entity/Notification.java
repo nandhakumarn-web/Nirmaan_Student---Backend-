@@ -84,4 +84,8 @@ public class Notification {
 		this.createdAt = createdAt;
 	}
 
+	public void setIsRead(boolean isRead) {
+		this.isRead = isRead;
+	}
+
 }
